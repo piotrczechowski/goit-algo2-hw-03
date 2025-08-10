@@ -1,0 +1,30 @@
+# Exclude specific directory
+/myenvy/
+
+# Standard ignores
+*.log
+*.tmp
+*.swp
+*.bak
+*.DS_Store
+
+# Dependency directories
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+/dist/
+/build/
+*.egg-info/
+*.so
+
+# IDE specific
+.vscode/
+.idea/
+*.iml
+
+# Environment files
+.env
+*.env.local
