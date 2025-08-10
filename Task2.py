@@ -73,12 +73,12 @@ if __name__ == "__main__":
         number=100
     )
 
-    # Time dict range queries (100 times)
+  
     dict_time = timeit.timeit(
         lambda: range_query_dict(d, min_price, max_price),
         number=100
     )
 
-    # Output results
+
     print(f"Total range_query time for OOBTree: {tree_time:.6f} seconds")
     print(f"Total range_query time for Dict: {dict_time:.6f} seconds")
